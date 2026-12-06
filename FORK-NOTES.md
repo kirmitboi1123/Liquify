@@ -70,3 +70,39 @@ lyrics view, settings panel, context menus, podcast/episode pages.
   still required.
 - Verified over CDP: home, Liked Songs, album page, now-playing sidebar all glass; up-next card
   bottom-left. Not checked: lyrics, fullscreen, settings, podcasts.
+
+## Spotify 1.3.8.620 (2026-11-18) - installed 2026-12-05 on 1.3.12.2781, verified
+
+Symptom: the top-bar search suggestions dropdown was see-through and the home cards
+painted OVER it. Spotify auto-updated 1.3.6 -> 1.3.8.620 on 2026-11-10 (logon script
+re-patched fine; CEF is Chrome 151).
+
+Found offline (clean 1.3.6 spa in `Backup-stale\xpui.spa`, clean 1.3.8 in `Backup\xpui.spa`,
+dropdown component in the live `Apps\xpui\xpui-modules.js`):
+- **Encore prefix moved `e-10860-` -> `e-101040-`.** All 36 suffixes the theme uses survive,
+  so it is a straight rename (126 hits in user.css, 2 in theme.js). Raw 20-char hashes: 0 lost.
+- **Search dropdown** = `.qGPO5O89umT0jc_uov5X` (open: `.new3zQ9Vq76sqxfGhBhj`), panel
+  `.ATzSlFakPhgCcp6m2wgQ`, rendered INSIDE `.Root__globalNav`. Spotify's CSS for it, the nav and
+  the main view is byte-identical 1.3.6 vs 1.3.8, so the change is DOM/Chromium side (not
+  pinned down without a live DOM probe). The theme glasses `.Root__globalNav` with a
+  backdrop-filter on the nav itself -> stacking context (dropdown z-index 7 only counts inside
+  the nav, main view paints over) + backdrop root (dropdown glass has nothing to blur).
+- Fix: `patch_theme.py` now rewrites the Encore prefix and turns the nav glass into
+  `before: true`; `tools/compat-1.3.8.css` adds `isolation: isolate` on the nav and lifts it to
+  `--above-everything-grid-area-z-index` while the dropdown is open or the nav has focus.
+
+Apply (closes Spotify!): back up `Themes\Liquify-1.3.5` -> `Liquify-1.3.5.bak-20261118`, copy
+`build\*` in, `spicetify refresh`, launch Spotify with `--remote-debugging-port=9229`, run
+`node tools/probe-search-dropdown.mjs` (expects pointsOnTop 9/9, navBackdrop none, navBeforeBackdrop
+url(...)), check the screenshot, relaunch Spotify WITHOUT the flag.
+Rollback: copy the .bak folder back, `spicetify refresh`.
+
+**Applied 2026-12-05 on Spotify 1.3.12.2781** (Spotify went 1.3.8 -> 1.3.10.2586 on 11-27 -> 1.3.12.2781
+on 12-05 before the fix went in). Encore moved again to `e-101111-` (same 36 suffixes), so
+`ENCORE_NEW` is now `e-101111-`. Dropdown classes unchanged. Probe (real CDP click + insertText; a
+synthetic value change does not mount the dropdown): open, 9/9 points on top, nav z 7 + isolate, nav
+backdrop none, glass on nav ::before and on the panel. Installed-theme backup:
+`Themes\Liquify-1.3.5.bak-20261205`.
+Still open: 4 now-playing-sidebar hashes gone in 1.3.12 with no 1:1 replacement (rebuilt
+component, `dwp-panel-section.css`): `PKImEWg_yeScioTo2IqG`, `szWwjswdmpTweR72owzg`,
+`jkHe7O1fLz6Q31gGdsBQ`, `UkkkYEcyxWrvPluOK8qf` (NPV sticky header + canvas block).

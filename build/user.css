@@ -258,7 +258,7 @@
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1) !important;
 }
 
-/* Scoped to the host so it beats the later .e-10860-legacy-button:hover scale. */
+/* Scoped to the host so it beats the later .e-101111-legacy-button:hover scale. */
 .main-actionButtons .main-actionButtons-button:hover {
   color: var(--text-base);
   transform: scale(1.05);
@@ -2825,7 +2825,7 @@ p.e-10810-text.encore-text-body-small.encore-internal-color-text-base {
   background-color: transparent !important;
 }
 
-.e-10860-legacy-chip__inner {
+.e-101111-legacy-chip__inner {
   border-radius: 13px;
   box-shadow: var(--liquify-shadow);
 }
@@ -2883,7 +2883,7 @@ p.e-10810-text.encore-text-body-small.encore-internal-color-text-base {
   transform: scale(1.03);
 }
 
-.e-10860-legacy-box--interactive:hover:after {
+.e-101111-legacy-box--interactive:hover:after {
   background-color: transparent;
 }
 
@@ -2990,14 +2990,14 @@ p.e-10810-text.encore-text-body-small.encore-internal-color-text-base {
   padding: 15px;
 }
 
-.e-10860-legacy-button-secondary {
+.e-101111-legacy-button-secondary {
   border-radius: 13px;
   border: none;
   box-shadow: var(--liquify-shadow);
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1) !important;
 }
 
-.e-10860-legacy-button-secondary:hover {
+.e-101111-legacy-button-secondary:hover {
   transform: scale(1.05);
 }
 
@@ -3031,7 +3031,7 @@ p.e-10810-text.encore-text-body-small.encore-internal-color-text-base {
   transform: scale(1.05);
 }
 
-button.e-10860-legacy-button.e-10860-legacy-button-tertiary.e-10860-overflow-wrap-anywhere.encore-text-body-small-bold.e-10860-legacy-button--small.e-10860-button-tertiary--small.e-10860-button--trailing.e-10860-button-tertiary--condensed.e-10860-button-tertiary--text-subdued.encore-internal-color-text-subdued {
+button.e-101111-legacy-button.e-101111-legacy-button-tertiary.e-101111-overflow-wrap-anywhere.encore-text-body-small-bold.e-101111-legacy-button--small.e-101111-button-tertiary--small.e-101111-button--trailing.e-101111-button-tertiary--condensed.e-101111-button-tertiary--text-subdued.encore-internal-color-text-subdued {
   border-radius: 12px;
   box-shadow: var(--liquify-shadow);
   padding: 7px;
@@ -3183,7 +3183,7 @@ button.e-10860-legacy-button.e-10860-legacy-button-tertiary.e-10860-overflow-wra
   box-shadow: var(--liquify-shadow);
 }
 
-.e-10860-legacy-box--tinted {
+.e-101111-legacy-box--tinted {
   background-color: transparent;
   box-shadow: var(--liquify-shadow)
 }
@@ -3192,7 +3192,7 @@ button.e-10860-legacy-button.e-10860-legacy-button-tertiary.e-10860-overflow-wra
   border-radius: 12px;
 }
 
-.e-10860-chip-clear {
+.e-101111-chip-clear {
   border-radius: 12px;
   box-shadow: var(--liquify-shadow);
 }
@@ -3379,14 +3379,14 @@ div:has(> .esdT7NhwpvXK5y8x_AhA) {
   --encore-icon-fill: white !important;
 }
 
-.e-10860-legacy-box.e-10860-legacy-box--naked.e-10860-legacy-box--interactive.e-10860-legacy-box--padding-custom.e-10860-legacy-box--padding-block-start-custom.e-10860-legacy-box--padding-block-end-custom.e-10860-legacy-box--hover-custom.e-10860-legacy-box--min-size.e-10860-legacy-list-row.e-10860-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg.gDbejgEjnpz9fEKRkCiK.r6xK0R0pC7058PXsz0GY.DioDd4ng50SNLwcMc20A.gmlZ8SqWP_iIhOkv5_g5.ueO1DGD8b_kDJrijm4eA,
-.e-10860-legacy-box.e-10860-legacy-box--naked.e-10860-legacy-box--interactive.e-10860-legacy-box--padding-custom.e-10860-legacy-box--padding-block-start-custom.e-10860-legacy-box--padding-block-end-custom.e-10860-legacy-box--hover-custom.e-10860-legacy-box--min-size.e-10860-legacy-list-row.e-10860-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg {
+.e-101111-legacy-box.e-101111-legacy-box--naked.e-101111-legacy-box--interactive.e-101111-legacy-box--padding-custom.e-101111-legacy-box--padding-block-start-custom.e-101111-legacy-box--padding-block-end-custom.e-101111-legacy-box--hover-custom.e-101111-legacy-box--min-size.e-101111-legacy-list-row.e-101111-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg.gDbejgEjnpz9fEKRkCiK.r6xK0R0pC7058PXsz0GY.DioDd4ng50SNLwcMc20A.gmlZ8SqWP_iIhOkv5_g5.ueO1DGD8b_kDJrijm4eA,
+.e-101111-legacy-box.e-101111-legacy-box--naked.e-101111-legacy-box--interactive.e-101111-legacy-box--padding-custom.e-101111-legacy-box--padding-block-start-custom.e-101111-legacy-box--padding-block-end-custom.e-101111-legacy-box--hover-custom.e-101111-legacy-box--min-size.e-101111-legacy-list-row.e-101111-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg {
   border-radius: 20px;
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1), box-shadow 0.28s ease !important;
 }
 
-.e-10860-legacy-box.e-10860-legacy-box--naked.e-10860-legacy-box--interactive.e-10860-legacy-box--padding-custom.e-10860-legacy-box--padding-block-start-custom.e-10860-legacy-box--padding-block-end-custom.e-10860-legacy-box--hover-custom.e-10860-legacy-box--min-size.e-10860-legacy-list-row.e-10860-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg.gDbejgEjnpz9fEKRkCiK.r6xK0R0pC7058PXsz0GY.DioDd4ng50SNLwcMc20A.gmlZ8SqWP_iIhOkv5_g5.ueO1DGD8b_kDJrijm4eA:hover,
-.e-10860-legacy-box.e-10860-legacy-box--naked.e-10860-legacy-box--interactive.e-10860-legacy-box--padding-custom.e-10860-legacy-box--padding-block-start-custom.e-10860-legacy-box--padding-block-end-custom.e-10860-legacy-box--hover-custom.e-10860-legacy-box--min-size.e-10860-legacy-list-row.e-10860-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg:hover {
+.e-101111-legacy-box.e-101111-legacy-box--naked.e-101111-legacy-box--interactive.e-101111-legacy-box--padding-custom.e-101111-legacy-box--padding-block-start-custom.e-101111-legacy-box--padding-block-end-custom.e-101111-legacy-box--hover-custom.e-101111-legacy-box--min-size.e-101111-legacy-list-row.e-101111-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg.gDbejgEjnpz9fEKRkCiK.r6xK0R0pC7058PXsz0GY.DioDd4ng50SNLwcMc20A.gmlZ8SqWP_iIhOkv5_g5.ueO1DGD8b_kDJrijm4eA:hover,
+.e-101111-legacy-box.e-101111-legacy-box--naked.e-101111-legacy-box--interactive.e-101111-legacy-box--padding-custom.e-101111-legacy-box--padding-block-start-custom.e-101111-legacy-box--padding-block-end-custom.e-101111-legacy-box--hover-custom.e-101111-legacy-box--min-size.e-101111-legacy-list-row.e-101111-legacy-list-row--has-leading.SrV50IUkKGdrtMamrx2E.WHmePp2RcjDcZf8l9fqg:hover {
   box-shadow: var(--liquify-shadow);
   transform: scale(1.03);
 }
@@ -3403,17 +3403,17 @@ div:has(> .esdT7NhwpvXK5y8x_AhA) {
   border-radius: 12px;
 }
 
-.e-10860-tab-item {
+.e-101111-tab-item {
   border-radius: 15px;
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1), box-shadow 0.28s ease !important;
 }
 
-.e-10860-tab-item:hover {
+.e-101111-tab-item:hover {
   box-shadow: var(--liquify-shadow);
   transform: scale(1.03);
 }
 
-.e-10860-tab-item:active {
+.e-101111-tab-item:active {
   background-color: transparent;
 }
 
@@ -3427,7 +3427,7 @@ div:has(> .esdT7NhwpvXK5y8x_AhA) {
   transform: scale(1.05);
 }
 
-.e-10860-button-primary__inner:hover {
+.e-101111-button-primary__inner:hover {
   transform: scale(1.03);
 }
 
@@ -3458,21 +3458,21 @@ div:has(> .esdT7NhwpvXK5y8x_AhA) {
   background-color: transparent !important;
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-bright-accent-set.e-10860-legacy-button--small.e-10860-button--leading {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-bright-accent-set.e-101111-legacy-button--small.e-101111-button--leading {
   border-radius: 12px;
   box-shadow: var(--liquify-shadow);
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-bright-accent-set.e-10860-button-icon-only--large {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-bright-accent-set.e-101111-button-icon-only--large {
   border-radius: 15px;
   box-shadow: var(--liquify-shadow);
 }
 
-.e-10860-legacy-button {
+.e-101111-legacy-button {
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1) !important;
 }
 
-.e-10860-legacy-button:hover {
+.e-101111-legacy-button:hover {
   transform: scale(1.03);
 }
 
@@ -3500,9 +3500,9 @@ span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-bright-
   background-color: transparent;
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverted-light-set.e-10860-button-icon-only--medium,
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-bright-accent-set.e-10860-button-icon-only--medium,
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-bright-accent-set.e-10860-button-icon-only--medium {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-inverted-light-set.e-101111-button-icon-only--medium,
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-bright-accent-set.e-101111-button-icon-only--medium,
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-bright-accent-set.e-101111-button-icon-only--medium {
   border-radius: 15px;
   box-shadow: var(--liquify-shadow);
 }
@@ -3641,12 +3641,12 @@ span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-bright-
   box-shadow: var(--liquify-shadow);
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverted-set.e-10860-legacy-button--small {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-inverted-set.e-101111-legacy-button--small {
   border-radius: 12px;
   box-shadow: var(--liquify-shadow);
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverted-light-set.e-10860-legacy-button--medium {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-inverted-light-set.e-101111-legacy-button--medium {
   border-radius: 15px;
   box-shadow: var(--liquify-shadow);
 }
@@ -4017,7 +4017,7 @@ span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverte
   text-align: center;
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverted-light-set.e-10860-legacy-button--small {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.encore-inverted-light-set.e-101111-legacy-button--small {
   border-radius: 12px;
   box-shadow: var(--liquify-shadow);
 }
@@ -4097,12 +4097,12 @@ span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverte
   border-radius: 20px;
 }
 
-.e-10860-legacy-box.e-10860-legacy-box--naked.e-10860-legacy-box--interactive.e-10860-legacy-box--padding-custom.e-10860-legacy-box--padding-block-start-custom.e-10860-legacy-box--padding-block-end-custom.e-10860-legacy-box--hover-custom.e-10860-legacy-box--active-custom.e-10860-legacy-box--min-size.e-10860-legacy-list-row.e-10860-legacy-list-row--has-leading.xVqnd9Ayf9IV3z82Vo9d.rroArLoQeAqlDAGnJ83r {
+.e-101111-legacy-box.e-101111-legacy-box--naked.e-101111-legacy-box--interactive.e-101111-legacy-box--padding-custom.e-101111-legacy-box--padding-block-start-custom.e-101111-legacy-box--padding-block-end-custom.e-101111-legacy-box--hover-custom.e-101111-legacy-box--active-custom.e-101111-legacy-box--min-size.e-101111-legacy-list-row.e-101111-legacy-list-row--has-leading.xVqnd9Ayf9IV3z82Vo9d.rroArLoQeAqlDAGnJ83r {
   border-radius: 20px;
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1), box-shadow 0.28s ease !important;
 }
 
-.e-10860-legacy-box.e-10860-legacy-box--naked.e-10860-legacy-box--interactive.e-10860-legacy-box--padding-custom.e-10860-legacy-box--padding-block-start-custom.e-10860-legacy-box--padding-block-end-custom.e-10860-legacy-box--hover-custom.e-10860-legacy-box--active-custom.e-10860-legacy-box--min-size.e-10860-legacy-list-row.e-10860-legacy-list-row--has-leading.xVqnd9Ayf9IV3z82Vo9d.rroArLoQeAqlDAGnJ83r:hover {
+.e-101111-legacy-box.e-101111-legacy-box--naked.e-101111-legacy-box--interactive.e-101111-legacy-box--padding-custom.e-101111-legacy-box--padding-block-start-custom.e-101111-legacy-box--padding-block-end-custom.e-101111-legacy-box--hover-custom.e-101111-legacy-box--active-custom.e-101111-legacy-box--min-size.e-101111-legacy-list-row.e-101111-legacy-list-row--has-leading.xVqnd9Ayf9IV3z82Vo9d.rroArLoQeAqlDAGnJ83r:hover {
   transform: scale(1.03);
   box-shadow: var(--liquify-shadow);
 }
@@ -4111,11 +4111,11 @@ span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverte
   border-radius: 12px;
 }
 
-.e-10860-button--tertiary {
+.e-101111-button--tertiary {
   transition: transform 0.28s cubic-bezier(0.3, 2.25, 0.32, 1) !important;
 }
 
-.e-10860-button--tertiary:hover {
+.e-101111-button--tertiary:hover {
   background-color: transparent !important;
   transform: scale(1.05);
 }
@@ -4154,12 +4154,12 @@ span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.encore-inverte
   border-radius: 20px;
 }
 
-span.e-10860-overflow-wrap-anywhere.e-10860-button-primary__inner.e-10860-legacy-button--small {
+span.e-101111-overflow-wrap-anywhere.e-101111-button-primary__inner.e-101111-legacy-button--small {
   border-radius: 12px;
   box-shadow: var(--liquify-shadow);
 }
 
-button.encore-text-body-small-bold.e-10860-legacy-button-primary.e-10860-legacy-button {
+button.encore-text-body-small-bold.e-101111-legacy-button-primary.e-101111-legacy-button {
   transform: none !important;
 }
 
@@ -4189,7 +4189,7 @@ button.encore-text-body-small-bold.e-10860-legacy-button-primary.e-10860-legacy-
   border-radius: 20px;
 }
 
-.e-10860-tab-list.e-10860-tab-list--content-align {
+.e-101111-tab-list.e-101111-tab-list--content-align {
   overflow: visible;
 }
 
@@ -4269,13 +4269,13 @@ img.ffzOCdGW6NQB2YMPie1D.hOb51AjYVXO1AAV66sBm.HRn_T9hOKPzrRL2LFvr0 {
   backdrop-filter: blur(2rem);
 }
 
-.e-10860-legacy-box--elevated {
+.e-101111-legacy-box--elevated {
   background-color: transparent;
   border-radius: 15px;
   box-shadow: var(--liquify-shadow);
 }
 
-span.e-10860-text.encore-text-body-medium.encore-internal-color-text-base {
+span.e-101111-text.encore-text-body-medium.encore-internal-color-text-base {
   color: white;
 }
 
@@ -4319,9 +4319,9 @@ span.e-10860-text.encore-text-body-medium.encore-internal-color-text-base {
   box-shadow: var(--liquify-shadow);
 }
 
-h2.e-10860-text.encore-text-title-small.encore-internal-color-text-base,
-p.e-10860-text.encore-text-body-small.encore-internal-color-text-base,
-button.encore-text-body-small-bold.e-10860-legacy-button--small.e-10860-legacy-button-secondary--text-base.encore-internal-color-text-base.e-10860-legacy-button.e-10860-legacy-button-secondary.e-10860-overflow-wrap-anywhere.GBlrJECamSgK15esE6Mf {
+h2.e-101111-text.encore-text-title-small.encore-internal-color-text-base,
+p.e-101111-text.encore-text-body-small.encore-internal-color-text-base,
+button.encore-text-body-small-bold.e-101111-legacy-button--small.e-101111-legacy-button-secondary--text-base.encore-internal-color-text-base.e-101111-legacy-button.e-101111-legacy-button-secondary.e-101111-overflow-wrap-anywhere.GBlrJECamSgK15esE6Mf {
   color: white;
 }
 /* ---- Spotify 1.3.5.3058 compat (local fork) ----
@@ -4420,4 +4420,22 @@ html.liquify-perf-no-glass ._qEwikUlZSIdhG1eHl6y {
 /* 48px header space + 30px for the header's margin (was .AfKmrZ306qeQTbYQfwLc) */
 .HuKs8FZg6Y75cV9Lh0Kk {
   margin-top: 78px;
+}
+
+/* ════════ Spotify 1.3.8.620 compat (2026-11-18) ════════ */
+
+/* Search suggestions dropdown (.qGPO…, open state .new3…) is rendered inside the
+   global nav. With the nav's glass as a backdrop-filter on the nav itself, the nav was
+   a stacking context, so the dropdown's own z-index only counted inside it and the
+   main view painted over the dropdown; the nav was also a backdrop root, so the
+   dropdown's glass had nothing to blur and came out clear. The nav glass now sits on
+   a ::before layer (theme.js before: true); isolation keeps that z-index:-1 layer
+   inside the nav, and the nav is lifted above the main view while search is in use. */
+.Root__globalNav {
+  isolation: isolate;
+}
+
+.Root__globalNav:has(.qGPO5O89umT0jc_uov5X.new3zQ9Vq76sqxfGhBhj),
+.Root__globalNav:focus-within {
+  z-index: var(--above-everything-grid-area-z-index, 7);
 }
